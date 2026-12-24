@@ -1,0 +1,4 @@
+saaf.db
+photos/
+__pycache__/
+.streamlit/secrets.toml
